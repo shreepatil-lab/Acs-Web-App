@@ -1,0 +1,26 @@
+{
+  "name": "acs-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others --names web,api \"npm run dev:web\" \"npm run dev:api\"",
+    "dev:web": "npm run dev --workspace=@acs/web --",
+    "dev:api": "npm run dev --workspace=@acs/api --",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces",
+    "preview": "npm run preview --workspace=@acs/web --",
+    "start:api": "npm run start --workspace=@acs/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.10.3",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "recommendations": [
+    "pkief.material-icon-theme",
+    "bradlc.vscode-tailwindcss",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "usernamehw.errorlens",
+    "christian-kohler.path-intellisense",
+    "formulahendry.auto-rename-tag",
+    "ecmel.vscode-html-css",
+    "pranaygp.vscode-css-peek",
+    "dsznajder.es7-react-js-snippets",
+    "ms-playwright.playwright",
+    "eamodio.gitlens",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}
